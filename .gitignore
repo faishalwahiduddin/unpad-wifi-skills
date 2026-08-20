@@ -1,0 +1,11 @@
+# Never commit certificate material or extracted keys
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+
+# Local logs and scratch output
+*.log
+screen*.png
